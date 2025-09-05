@@ -1,0 +1,28 @@
+# .gitignore for Python projects
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env
+.env.*
+
+# Mac OS
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Jupyter notebooks
+.ipynb_checkpoints
+
+# Log files
+*.log
+
+# pyproject builds
+*.egg-info/
+dist/
+build/
