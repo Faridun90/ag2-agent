@@ -19,7 +19,7 @@ def main():
     
     user.initiate_chat(
         manager,
-        message="Generate a problem about 'string manipulation' in LeetCode style.",
+        message="Generate a problem about 'dfs' in LeetCode style.",
         summary_method="last_msg",
         enable_print=True  
     )
